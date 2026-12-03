@@ -1,0 +1,9 @@
+# ninja log v7
+11	786	8179476442557546	CMakeFiles/receptor.dir/receptor.c.obj	1d5064ed1f9e592b
+17	583	8179600008598115	CMakeFiles/transmissor.dir/transmissor.c.obj	d029bb287a3ea3b8
+584	922	8179600014230180	transmissor.exe	5fc2d6c54f0ce56c
+790	1261	8179476450343647	receptor.exe	2b419fee8cb51b52
+22	388	8179607965413513	CMakeFiles/receptor.dir/receptor.c.obj	1d5064ed1f9e592b
+13	409	8179607965259305	CMakeFiles/transmissor.dir/transmissor.c.obj	d029bb287a3ea3b8
+410	676	8179607969368762	transmissor.exe	5fc2d6c54f0ce56c
+389	701	8179607969163087	receptor.exe	2b419fee8cb51b52

@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -I\"C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio\" -isystem C:/msys64/ucrt64/bin/../include/gstreamer-1.0 -isystem C:/msys64/ucrt64/bin/../include/glib-2.0 -isystem C:/msys64/ucrt64/bin/../lib/glib-2.0/include -g -std=c11 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\transmissor.dir\\transmissor.c.obj -c \"C:\\Users\\frede\\Desktop\\GSTREAMER\\Atividade - Streaming usando GStreamer para Fluxo de Áudio\\transmissor.c\"",
+  "file": "C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio/transmissor.c",
+  "output": "C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio/build/CMakeFiles/transmissor.dir/transmissor.c.obj"
+},
+{
+  "directory": "C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\gcc.exe -I\"C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio\" -isystem C:/msys64/ucrt64/bin/../include/gstreamer-1.0 -isystem C:/msys64/ucrt64/bin/../include/glib-2.0 -isystem C:/msys64/ucrt64/bin/../lib/glib-2.0/include -g -std=c11 -Wall -Wextra -Wno-unused-parameter -o CMakeFiles\\receptor.dir\\receptor.c.obj -c \"C:\\Users\\frede\\Desktop\\GSTREAMER\\Atividade - Streaming usando GStreamer para Fluxo de Áudio\\receptor.c\"",
+  "file": "C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio/receptor.c",
+  "output": "C:/Users/frede/Desktop/GSTREAMER/Atividade - Streaming usando GStreamer para Fluxo de Áudio/build/CMakeFiles/receptor.dir/receptor.c.obj"
+}
+]
